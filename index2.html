@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Link Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="glow-title">hicopk Link Hub made by hicopk CEDS To</h1>
+
+
+    <input
+      type="text"
+      id="search"
+      placeholder="Search links..."
+      autocomplete="off"
+    >
+
+    <ul id="link-list">
+      <li data-title="Google Search">
+        <a href="https://discord.gg/6KNa9qZ58T" target="_blank">hicopk's Discord server</a>
+      </li>
+      <li data-title="YouTube Videos">
+        <a href="https://discord.gg/JbZ2gBe8WF" target="_blank">Penguin0x WEB discord server (where i got all the game)</a>
+      </li>
+    </ul>
+
+    <p id="no-results" class="hidden">No links found.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+<script>
+  const searchInput = document.getElementById("search");
+  const linkList = document.getElementById("link-list");
+  const links = Array.from(linkList.querySelectorAll("a"));
+  const noResults = document.getElementById("no-results");
+
+  function filterLinks(query) {
+    const normalizedQuery = query.trim().toLowerCase();
+    let visibleCount = 0;
+
+    links.forEach(li => {
+      const text =
+        (li.dataset.title || li.textContent).toLowerCase();
+
+      if (!normalizedQuery || text.includes(normalizedQuery)) {
+        li.style.display = "";
+        visibleCount++;
+      } else {
+        li.style.display = "none";
+      }
+    });
+
+    if (normalizedQuery && visibleCount === 0) {
+      noResults.classList.remove("hidden");
+    } else {
+      noResults.classList.add("hidden");
+    }
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", e => {
+      filterLinks(e.target.value);
+    });
+
+    // Optional: focus search on load, but only if present
+    searchInput.focus();
+  }
+</script>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Open New Tab on Key Press</title>
+<style>
+  h1 {
+    color: green;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<h1> </h1>
+
+<script>
+  document.addEventListener('keydown', function(event) {
+    if (event.key === '*' || event.key === '*') {
+      event.preventDefault();
+      window.open('https://classroom.google.com/', '_blank');
+    }
+  });
+  document.addEventListener('keypress', function(eventva) {
+  // Check if the pressed key is the 'Escape' key (adjust as needed)
+  if (eventa.key === '9') {
+    // Attempt to close the current window/tab
+    window.close();
+  }
+});
+
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Page Opening Animation</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Intro overlay -->
+  <div class="intro">
+    <div class="intro-logo">
+      <span class="intro-circle"></span>
+      <span class="intro-text">H</span>
+    </div>
+    <p class="intro-subtitle">Loading experience</p>
+<body>
+<html>
